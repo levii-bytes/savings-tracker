@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ipon savings tracker</title>
+<meta name="description" content="Track your savings accounts on your own device, online or offline.">
+<meta name="theme-color" content="#e9eef5">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Ipon">
+<link rel="stylesheet" href="styles.css">
+<script src="js/theme.js"></script>
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#/"><img src="icons/icon.svg" alt="" width="32" height="32">Ipon</a>
+  <nav aria-label="Main">
+    <a href="#/" data-nav="savings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H18v3M3 7.5V17a2.5 2.5 0 0 0 2.5 2.5H21V8H5"/><path d="M16.5 13.7h.01"/></svg>
+      Savings</a>
+    <a href="#/reports" data-nav="reports">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-4M12 16V5M17 16V9"/></svg>
+      Reports</a>
+    <a href="#/backup" data-nav="backup">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4 16v3.5h16V16"/></svg>
+      Backup<span class="dot" id="backup-dot" hidden></span></a>
+    <a href="#/settings" data-nav="settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg>
+      Settings</a>
+  </nav>
+  <button class="primary add" data-action="new-entry" type="button">Add entry</button>
+</header>
+<div id="reminder" role="region" aria-label="Backup reminder" hidden></div>
+<main id="main" tabindex="-1"><p class="muted">Opening your savings…</p></main>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Ipon needs JavaScript to run.</noscript>
+</body>
+</html>
